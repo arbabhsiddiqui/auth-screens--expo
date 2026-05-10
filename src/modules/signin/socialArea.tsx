@@ -7,20 +7,20 @@ const SocialArea = () => {
             <View style={styles.icon}>
                 <Feather name="facebook"
                     size={30}
-                    color="#ffffff"
+                    color="#242625"
                 />
             </View>
             <View style={styles.icon}>
                 <AntDesign
                     name="google"
                     size={30}
-                    color="#fff"
+                    color="#242625"
                 />
             </View>
             <View style={styles.icon}>
                 <Feather name="instagram"
                     size={30}
-                    color="#ffffff"
+                    color="#242625"
                 />
             </View>
         </View>
@@ -40,7 +40,7 @@ const styles = StyleSheet.create({
     icon: {
         borderRadius: 18,
         borderWidth: 1,
-        borderColor: "#fff",
+        borderColor: "#242625",
         padding: 10
     }
 })

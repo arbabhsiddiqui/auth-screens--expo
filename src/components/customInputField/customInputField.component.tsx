@@ -32,7 +32,7 @@ const CustomInputField = ({
             <TextInput
                 style={styles.input}
                 placeholder={placeholder}
-                placeholderTextColor="#6B7280"
+                placeholderTextColor="#393E3D"
                 secureTextEntry={secure && !showPassword}
                 value={value}
                 onChangeText={onChangeText}
@@ -55,9 +55,9 @@ export default CustomInputField
 
 const styles = StyleSheet.create({
     container: {
-        height: 60,
-        backgroundColor: "#1A1D24",
-        borderRadius: 18,
+        height: 55,
+        backgroundColor: "#FDFFFF",
+        borderRadius: 26,
         flexDirection: "row",
         alignItems: "center",
         paddingHorizontal: 18,
@@ -68,7 +68,7 @@ const styles = StyleSheet.create({
 
     input: {
         flex: 1,
-        color: "#fff",
+        color: "#171717",
         marginLeft: 12,
         fontSize: 15,
         fontFamily: "Poppins_400Regular",

@@ -51,7 +51,7 @@ const styles = StyleSheet.create({
 
     container: {
         width: "100%",
-        backgroundColor: "#082318",
+        backgroundColor: "#F6F6F6",
         flex: 1,
         paddingLeft: 30,
         paddingRight: 30,
@@ -71,6 +71,6 @@ const styles = StyleSheet.create({
 
     },
     text: {
-        color: "#d3cbcb"
+        color: "#393E3D"
     }
 });

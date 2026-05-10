@@ -21,14 +21,14 @@ const styles = StyleSheet.create({
         justifyContent: "flex-start",
     },
     title: {
-        color: "#FFFFFF",
+        color: "#393E3D",
         fontSize: 34,
         textAlign: "center",
         fontFamily: "Poppins_700Bold",
     },
     subTitle: {
-        fontSize: 18,
+        fontSize: 14,
         fontFamily: "Poppins_400Regular",
-        color: "#aaa",
+        color: "#848383",
     }
 })
