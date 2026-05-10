@@ -31,7 +31,7 @@ export default SocialArea
 
 const styles = StyleSheet.create({
     container: {
-        marginBlockStart: 30,
+        marginTop: 30,
         justifyContent: "center",
         alignItems: "center",
         flexDirection: "row",

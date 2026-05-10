@@ -30,7 +30,7 @@ const SignInScreen = () => {
                     Don't  have an account? Sign up.
                 </Text>
 
-                <Text style={[styles.text, { marginBlockStart: 10 }]}>
+                <Text style={[styles.text, { marginTop: 10 }]}>
 
                     Forget your password ?
                 </Text>
@@ -61,11 +61,11 @@ const styles = StyleSheet.create({
 
     img: {
         alignSelf: 'center',
-        marginBlockStart: 70
+        marginTop: 70
     }
     ,
     footer: {
-        marginBlockStart: 20,
+        marginTop: 20,
         justifyContent: "center",
         alignItems: "center",
 

@@ -1,56 +1,284 @@
-# Welcome to your Expo app 👋
+# Auth Screens – Expo SDK 55
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Modern authentication UI built with:
 
-## Get started
+- Expo SDK 55
+- Expo Router
+- React Native
+- TypeScript
+- Modular architecture
+- Reusable UI components
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+# Preview
 
-2. Start the app
+![App Screenshot](./Screenshot%202026-05-10%20162124.png)
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+# Features
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- Modern authentication UI
+- Reusable button system
+- Reusable input fields
+- Password visibility toggle
+- Expo Router support
+- Modular scalable architecture
+- TypeScript support
+- Poppins font integration
+- Responsive layout
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+# Tech Stack
 
-When you're ready, run:
+- React Native
+- Expo SDK 55
+- Expo Router
+- TypeScript
+- Expo Vector Icons
+- Expo Google Fonts
 
-```bash
-npm run reset-project
+---
+
+# Project Structure
+
+```txt
+src/
+├── app/
+│   ├── _layout.tsx
+│   └── index.tsx
+│
+├── components/
+│   ├── button/
+│   └── customInputField/
+│
+├── constants/
+│
+├── libs/
+│
+└── modules/
+    └── signin/
+        ├── form.tsx
+        ├── headerArea.tsx
+        ├── socialArea.tsx
+        └── index.tsx
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-### Other setup steps
+# Why This Structure?
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+This project follows a **modular feature-based architecture**.
 
-## Learn more
+Instead of placing all screens, components, hooks, and services globally, each feature keeps its own logic together.
 
-To learn more about developing your project with Expo, look at the following resources:
+Example:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```txt
+modules/signin/
+```
 
-## Join the community
+contains:
+- sign-in UI
+- sign-in components
+- sign-in logic
 
-Join our community of developers creating universal apps.
+This approach helps with:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- scalability
+- cleaner code organization
+- easier maintenance
+- better team collaboration
+- easier refactoring
+
+---
+
+# Folder Explanation
+
+## `app/`
+
+Handled by Expo Router.
+
+Contains only route files.
+
+Example:
+
+```txt
+app/index.tsx
+```
+
+keeps routing separate from business logic.
+
+---
+
+## `components/`
+
+Contains reusable global UI components.
+
+Example:
+- Button
+- Input
+- Modal
+- Loader
+
+These components can be reused across the entire app.
+
+---
+
+## `modules/`
+
+Contains feature-specific code.
+
+Example:
+
+```txt
+modules/signin/
+```
+
+Only sign-in related logic lives there.
+
+This prevents unrelated features from becoming mixed together.
+
+---
+
+## `constants/`
+
+Stores shared constants such as:
+- colors
+- spacing
+- fonts
+- theme values
+
+---
+
+## `libs/`
+
+Contains shared utilities and libraries.
+
+Example:
+- axios setup
+- storage helpers
+- API clients
+
+---
+
+# Installation
+
+Clone the repository:
+
+```bash
+git clone <your-repository-url>
+```
+
+Move into the project:
+
+```bash
+cd auth-screens
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+# Running the Project
+
+Start the development server:
+
+```bash
+npx expo start
+```
+
+Then:
+
+- Press `a` → Open Android emulator
+- Press `i` → Open iOS simulator
+- Scan QR code → Open on physical device using Expo Go
+
+---
+
+# Font Setup
+
+Fonts are loaded globally inside:
+
+```txt
+src/app/_layout.tsx
+```
+
+Example:
+
+```tsx
+useFonts({
+  Poppins_400Regular,
+  Poppins_500Medium,
+  Poppins_600SemiBold,
+  Poppins_700Bold,
+})
+```
+
+Loading fonts globally prevents reloading fonts inside every component.
+
+---
+
+# Reusable Components
+
+## CustomButton
+
+Supports:
+- multiple variants
+- multiple sizes
+- loading state
+- disabled state
+- icon support
+
+---
+
+## CustomInputField
+
+Supports:
+- icons
+- secure password input
+- password visibility toggle
+- controlled inputs
+
+---
+
+# Expo Router Integration
+
+Thin route approach:
+
+```tsx
+// src/app/index.tsx
+
+import SignInScreen from "@/modules/signin";
+
+export default function Home() {
+  return <SignInScreen />;
+}
+```
+
+The route file only handles navigation.
+
+Actual feature logic remains modular.
+
+---
+
+# Notes
+
+- Avoid using `fontWeight` with custom fonts.
+- Load fonts globally instead of inside components.
+
+---
+
+# Future Improvements
+
+- Authentication API integration
+- Zustand/Redux store
+- Form validation
+- Theme system
+- Social login integration
+- Animations
+

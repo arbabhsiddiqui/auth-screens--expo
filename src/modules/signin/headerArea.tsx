@@ -16,7 +16,7 @@ export default HeaderArea
 
 const styles = StyleSheet.create({
     container: {
-        marginBlockStart: 14,
+        marginTop: 14,
         alignItems: "center",
         justifyContent: "flex-start",
     },

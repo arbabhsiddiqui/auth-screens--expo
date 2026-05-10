@@ -42,7 +42,7 @@ export default SignForm
 
 const styles = StyleSheet.create({
     container: {
-        marginBlockStart: 30,
+        marginTop: 30,
         // paddingHorizontal: 24,
     }
 })
